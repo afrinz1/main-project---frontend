@@ -1,0 +1,49 @@
+
+============================================================
+GAIT ANALYSIS & COGNITIVE ASSESSMENT REPORT
+============================================================
+
+Date/Time: 2026-01-01 11:11:36
+Duration: 29.99 seconds
+
+PREDICTED MMSE SCORE: 27/30 (90.0%)
+
+COGNITIVE STATUS: Normal Cognition
+RISK ASSESSMENT: Low Risk
+CONFIDENCE LEVEL: 65.9%
+
+============================================================
+GAIT PARAMETERS (Bilateral Average)
+============================================================
+
+Temporal Parameters:
+  • Step Time:              550.0 ms
+  • Stride Time:            1035.0 ms
+  
+Stance/Swing Distribution:
+  • Stance Phase:           701.5 ms
+  • Swing Phase:            389.0 ms
+  
+Balance Parameters:
+  • Single Limb Support:    389.0 ms
+  • Initial Double Support: 152.0 ms
+  • Terminal Double Supp.:  151.0 ms
+
+============================================================
+GAIT EVENTS DETECTED
+============================================================
+
+Left Foot:
+  • Heel Strikes: 36
+  • Toe Offs:     36
+
+Right Foot:
+  • Heel Strikes: 38
+  • Toe Offs:     39
+
+============================================================
+
+Note: This is a computational prediction based on gait analysis.
+Clinical diagnosis should be made by qualified healthcare professionals.
+
+============================================================
